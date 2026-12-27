@@ -46,15 +46,13 @@ const projects = [
     title: "AgentGuard AI",
     description: "AI agent security and evaluation platform.",
     tags: ["JavaScript", "AI"],
-    // Placeholder link — replace with actual GitHub repository URL when available
-    link: "#placeholder-agentguard-repo"
+    link: "https://github.com/khansaheem786/AgentGuard_AI"
   },
   {
     title: "AuthFlow",
     description: "Authentication application with JWT authentication and secure API workflows.",
     tags: ["HTML/CSS", "JavaScript", "Backend"],
-    // Placeholder link — replace with actual GitHub repository URL when available
-    link: "#placeholder-authflow-repo"
+    link: "https://github.com/khansaheem786/AuthFlow-User-Authentication-System"
   }
 ];
 
